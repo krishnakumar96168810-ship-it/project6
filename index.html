@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- QRCode.js Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>QR Code Generator</h1>
+     <level class="lev">Text or URL</level>
+    <input type="text" id="text" placeholder="Enter Text or URL">
+
+    <label class="lev">QR Size</label>
+    <select id="size">
+        <option value="150">150x 50</option>
+        <option value="200" selected>200x200</option>
+        <option value="250">250x250</option>
+        <option value="300">300x300</option>
+    </select>
+
+    
+    <!-- <label class="lev">QR Color</label> -->
+    <input type="color" id="color" value="#000000">
+    <div id="qrcode"></div>
+    <button onclick="generateQR()">Generate QR</button>
+
+    <button onclick="downloadQR()">Download QR</button>
+
+    <!-- <button onclick="toggleMode()">Dark / Light Mode</button> -->
+
+    <!-- <div id="qrcode"></div> -->
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
